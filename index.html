@@ -8,7 +8,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black">
-    <title></title>
+    <title>lipstick game - Peter</title>
     <link rel="stylesheet" href="./css/game.css">
     <script type="text/javascript" src="./js/bodymovin.js"></script>
     <script type="text/javascript" src="./js/jweixin-1.3.2.js"></script>
@@ -32,16 +32,16 @@
     <img id="levelSwitchBoxMain" class="levelSwitchBoxMain" src="./img/level_1_main.jpg">
 
 </div>
-<div class="PopupBox" id="gameOverBox" style="display: none;">
+<div class="PopupBox" id="gameOverBox" role="dialog" aria-labelledby="gameOverBoxTitle" style="display: none;">
     <!--<div id="gameOverClose" class="close"><img src="https://wxopen.yiszh.com/addons/wn_ttrouges/style/img/close_btn.jpg"></div>-->
     <!--<div class="gameOverIcon"></div>-->
     <div id="gameOverBoxTitle">闯关失败</div>
-    <div class="PopupBoxBtn" id="gameOverBoxBtn">重新闯关</div>
+    <button type="button" class="PopupBoxBtn" id="gameOverBoxBtn">重新闯关</button>
 </div>
-<div class="PopupBox" id="gameSuccessBox" style="display: none;">
+<div class="PopupBox" id="gameSuccessBox" role="dialog" aria-labelledby="gameSuccessBoxText" style="display: none;">
     <!--<div id="gameSuccessClose" class="close"><img src="https://wxopen.yiszh.com/addons/wn_ttrouges/style/img/close_btn.jpg"></div>-->
     <div id="gameSuccessBoxText">恭喜您，闯关成功</div>
-    <div class="PopupBoxBtn" id="gameSuccessBoxBtn">点击我的口红领取</div>
+    <button type="button" class="PopupBoxBtn" id="gameSuccessBoxBtn">点击我的口红领取</button>
 </div>
 <!-- blur -->
 <div class="layoutRoot " id="app" data-game_id="undefined" data-openid="">
